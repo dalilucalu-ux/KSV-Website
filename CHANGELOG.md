@@ -1,0 +1,12 @@
+# Changelog
+
+## 01.01.2027 – Website-Grundgerüst und Branch-Struktur
+
+- Erste statische Startseite mit HTML, CSS und JavaScript ergänzt.
+- KSV-Logo im Kopf- und Fußbereich eingebunden.
+- `main` auf Website-Dateien, README und Changelog beschränkt; Projektunterlagen bleiben im Branch `Zusammenarbeit`.
+
+## 20.12.2026 – Zusammenarbeit dokumentiert
+
+- Grundregeln für die Zusammenarbeit ergänzt.
+- Changelog für zukünftige Änderungen angelegt.
