@@ -1,5 +1,9 @@
 # Changelog
 
+## 01.01.2027 – Bauauftrag für die neue Gestaltung
+
+- DESIGN.md (3D, Interaktion, Karten, Leitidee), INHALT.md (Inhalte aus dem Briefing) und CLAUDE.md ergänzt. Die Website selbst ist unverändert.
+
 ## 01.01.2027 – Branches aufgeräumt
 
 - Frühere Entwürfe und Versionsstände im Codex-Branch gesichert und die Arbeitsstruktur auf drei Branches reduziert.
