@@ -8,7 +8,7 @@ Die öffentliche Website der Kreisschülervertretung Kreis Recklinghausen. Das P
 - **`Codex-Experimente`** ist der Arbeitsbereich für Codex. Hier liegen Codex-Experimente, Entwürfe, KI-Skills und Projektunterlagen. Daraus kommen nur abgestimmte Website-Änderungen nach `main`.
 - **`Claude`** ist der Arbeitsbereich für Claude. Hier entstehen unabhängig die eigenen Experimente und Entwürfe. Abgestimmte Website-Änderungen kommen nach `main`.
 
-Vorhandene ältere Arbeits-Branches und offene Pull Requests bleiben zunächst erhalten, damit keine Entwürfe oder laufenden Abstimmungen verloren gehen. Sie gehören nicht zur dauerhaften Grundstruktur. Änderungen werden vor der Übernahme in `main` gemeinsam geprüft; dabei nur die freigegebenen Website-Dateien sowie gegebenenfalls README und Changelog übernehmen.
+Änderungen werden vor der Übernahme in `main` gemeinsam geprüft; dabei nur die freigegebenen Website-Dateien sowie gegebenenfalls README und Changelog übernehmen. Frühere Entwürfe und ihre Versionsstände sind im Codex-Branch gesichert.
 
 ## Website ansehen und veröffentlichen
 

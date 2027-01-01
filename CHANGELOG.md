@@ -1,5 +1,9 @@
 # Changelog
 
+## 01.01.2027 – Branches aufgeräumt
+
+- Frühere Entwürfe und Versionsstände im Codex-Branch gesichert und die Arbeitsstruktur auf drei Branches reduziert.
+
 ## 01.01.2027 – Arbeitsbereiche festgelegt
 
 - `main` als maßgeblichen Website-Stand und `Codex-Experimente` sowie `Claude` als getrennte Experimentierbereiche dokumentiert.
