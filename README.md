@@ -2,12 +2,16 @@
 
 Die öffentliche Website der Kreisschülervertretung Kreis Recklinghausen. Das Punktesystem ist ein separates Projekt.
 
-## Inhalt von `main`
+## Was gehört wohin?
 
-Dieser Branch enthält das Website-Grundgerüst (`index.html`, `style.css`, `script.js` und `assets/`) sowie diese README und das Changelog. Die Website kann lokal durch Öffnen von `index.html` angesehen werden. Sie ist ein erster Entwurf; Inhalte und Funktionen werden noch ergänzt.
+- **`main`** enthält den maßgeblichen Stand der Website: alle Dateien, die später veröffentlicht werden sollen, sowie `README.md` und `CHANGELOG.md`. Hier landen abgestimmte und geprüfte Änderungen.
+- **`Codex-Experimente`** ist der Arbeitsbereich für Codex. Hier liegen Codex-Experimente, Entwürfe, KI-Skills und Projektunterlagen. Daraus kommen nur abgestimmte Website-Änderungen nach `main`.
+- **`Claude`** ist der Arbeitsbereich für Claude. Hier entstehen unabhängig die eigenen Experimente und Entwürfe. Abgestimmte Website-Änderungen kommen nach `main`.
 
-Für die spätere Veröffentlichung über Cloudflare werden die Website-Dateien und der Ordner `assets/` verwendet. Bei einem direkten Upload können README und Changelog weggelassen werden.
+Vorhandene ältere Arbeits-Branches und offene Pull Requests bleiben zunächst erhalten, damit keine Entwürfe oder laufenden Abstimmungen verloren gehen. Sie gehören nicht zur dauerhaften Grundstruktur. Änderungen werden vor der Übernahme in `main` gemeinsam geprüft; dabei nur die freigegebenen Website-Dateien sowie gegebenenfalls README und Changelog übernehmen.
 
-## Zusammenarbeit
+## Website ansehen und veröffentlichen
 
-Projektunterlagen und Regeln zur Zusammenarbeit liegen im Branch [Zusammenarbeit](https://github.com/dalilucalu-ux/KSV-Website/tree/Zusammenarbeit). Änderungen entstehen auf eigenen Aufgaben-Branches und werden über Pull Requests geprüft. Weitere Entwürfe und KI-Skills liegen in ihren jeweiligen Branches.
+Die Website besteht derzeit aus `index.html`, `style.css`, `script.js` und dem Ordner `assets/`. Zum lokalen Ansehen `index.html` im Browser öffnen. Für die spätere Veröffentlichung über Cloudflare werden die Website-Dateien und `assets/` verwendet; README und Changelog können beim direkten Upload weggelassen werden.
+
+Die Website ist noch ein erster Entwurf; Inhalte und Funktionen werden weiter ergänzt.
