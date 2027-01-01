@@ -1,5 +1,9 @@
 # Changelog
 
+## 01.01.2027 – Arbeitsbereiche festgelegt
+
+- `main` als maßgeblichen Website-Stand und `Codex-Experimente` sowie `Claude` als getrennte Experimentierbereiche dokumentiert.
+
 ## 01.01.2027 – Website-Grundgerüst und Branch-Struktur
 
 - Erste statische Startseite mit HTML, CSS und JavaScript ergänzt.
