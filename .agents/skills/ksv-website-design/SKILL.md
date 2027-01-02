@@ -16,6 +16,13 @@ description: Design, Technik und Prüfung der KSV-Startseite (3D-Perlen, KSV San
 - Auf dem Handy muss alles genauso gut aussehen, nicht nur verkleinert.
 - Verworfen, nicht zurückholen: kantige Schrift "KSV Halle", dunkler Filz, Stadtkarte mit Nadeln als Einstieg, Kamerafahrt mit Megafon.
 
+## Neueste Wünsche aus der KSV, noch nicht umgesetzt (02.01.2027)
+- Nicht alles auf die Startseite: eigene Unterseiten (etwa Über uns, Vorstand, Themen, Termine, Mitmachen). Die Startseite macht neugierig und verlinkt dorthin.
+- Große Schrift, wenig Text.
+- Jung, dynamisch und spielerisch. Ob die Farben ruhiger werden sollen, ist noch offen.
+- Viele echte Bilder und Videos aus der Arbeit der KSV, damit man Einblicke bekommt. Nur mit Einverständnis der Abgebildeten.
+- Laptop und iPad sollen gleich gut aussehen. Auf einem echten iPad ist dieser Stand noch nicht getestet.
+
 ## Look
 | Rolle | Wert |
 |---|---|
