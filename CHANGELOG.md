@@ -1,5 +1,12 @@
 # Changelog
 
+## 02.01.2027 – Startseite neu: hell, clean, Perlen
+
+- Nach Rückmeldung aus der Gruppe neu gebaut. Rund 1500 3D-Perlen bilden oben das Logo und bauen sich beim Scrollen um: 67 Schülervertretungen, Kreiskarte, Baum, Gleichheitszeichen, Fahrrad, Zahl, Weg der Mitbestimmung, eigenes Wort.
+- Neue eigene Schrift "KSV Sans" (abgeleitet von Outfit, SIL OFL), auch als TTF für Videos. Bauskript: `_notizen/bausteine/build_ksv_sans.py`.
+- Echte Zahlen und AG-Projekte statt Platzhaltern. Vorstand, Termine, Instagram und Satzung folgen noch. Formulare senden nichts.
+- Für die Zusammenarbeit: `AGENTS.md`, Skill `.agents/skills/ksv-website-design/`, `vorschau.py` zum Ansehen.
+
 ## 02.01.2027 – Demo der ganzen Startseite
 
 - Eine durchgehende 3D-Kamerafahrt (`erlebnis.js`, `erlebnis.css`): Megafon ruft das Motto, Flug durch den Trichter auf die Kreiskarte, Säulen wachsen zur Wand, Vorstandskarten, Themen, Zebrastreifen werden zu Infokarten, das Megafon saugt sie ein, Mitmachen.

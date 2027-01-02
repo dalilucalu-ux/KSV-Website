@@ -34,5 +34,20 @@ SVen der Schulen, Delegierte, Kreisschülerkonferenz, Vorstand, Arbeitsgruppen, 
 ## Sprache
 Jung, verständlich, sachlich, selbstbewusst, einladend, nicht bürokratisch.
 
+## Zahlen und Projekte (aus dem Jahresrückblick der KSV)
+- Über 35 von 67 SVen im Kreis machen in der KSV mit.
+- 3 Kreisschülerkonferenzen mit über 140 Schülerinnen und Schülern.
+- 16 Sitzungen des Kreisvorstands, 3 Landesdelegiertenkonferenzen.
+- Gremien: 6 Sitzungen im Ausschuss für Schule und Bildung, 3 im regionalen Lenkungskreis, 2 in der AG "Rassismus in RE".
+- 3 Vorträge, zwei davon auf SV-Seminaren.
+- AG Klimaschutz: Aufbruch Klima Vest. AG Antidiskriminierung: Spenden sammeln für das Frauenhaus. AG Sichere Schulwege: Fahrraddemo, 1. Mai, ADFC.
+- Fester Partner: Regionales Bildungsbüro.
+
+## Was noch fehlt
+- Vorstand: Namen, Fotos, Schulen, Funktionen, Motivation (nur mit Einverständnis).
+- Ansprechpartner der AGs, Status der Projekte, Termine, Neuigkeiten.
+- Instagram-Adresse, Satzung, Geschäftsordnung.
+- Empfänger für Newsletter und Kontaktformular samt Datenschutz.
+
 ## Noch offen
 Der Mitgliederbereich mit Punkten steht im Briefing, laut README ist das Punktesystem aber ein eigenes Projekt.
