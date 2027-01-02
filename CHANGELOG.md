@@ -1,5 +1,9 @@
 # Changelog
 
+## 02.01.2027 – Bausteine ergänzt
+
+- Logo, 3D-Relief, Schrift "KSV Halle" und Bauskripte unter `_notizen/bausteine/`. Die Website selbst ist unverändert.
+
 ## 01.01.2027 – Bauauftrag für die neue Gestaltung
 
 - DESIGN.md (3D, Interaktion, Karten, Leitidee), INHALT.md (Inhalte aus dem Briefing) und CLAUDE.md ergänzt. Die Website selbst ist unverändert.
