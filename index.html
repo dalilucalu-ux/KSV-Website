@@ -3,74 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Die Kreisschülervertretung Kreis Recklinghausen vernetzt und vertritt Schülerinnen und Schüler.">
+  <meta name="description" content="Die Interessenvertretung der Schülerinnen und Schüler im Kreis Recklinghausen.">
+  <meta name="theme-color" content="#f4f7f1">
   <title>KSV Kreis Recklinghausen</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="icon" href="assets/ksv-logo.png">
+  <link rel="preload" href="assets/schrift/KSVSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="erlebnis.css">
+  <script>if (/Chrome\//.test(navigator.userAgent)) document.documentElement.classList.add('lg');</script>
+  <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
+  <script src="erlebnis.js" type="module"></script>
 </head>
 <body>
-  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
-  <header class="header" id="start">
-    <a class="brand" href="#start" aria-label="KSV Kreis Recklinghausen – zur Startseite">
-      <img class="brand-logo" src="assets/ksv-logo.png" alt="" width="64" height="64">
-      <span class="brand-name">Kreisschülervertretung<br>Kreis Recklinghausen</span>
-    </a>
-    <details class="navigation">
-      <summary>Menü <span aria-hidden="true">☰</span></summary>
-      <nav aria-label="Hauptnavigation">
-        <a href="#ueber-uns">Über uns</a>
-        <a href="#themen">Themen</a>
-        <a href="#termine">Termine</a>
-        <a href="#mitmachen">Mitmachen</a>
-      </nav>
-    </details>
-    <a class="header-link" href="#mitmachen">Dabei sein <span aria-hidden="true">↗</span></a>
+  <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="liquid" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feImage href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22920%22%20height%3D%2264%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22a%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22rgb(255%2C128%2C128)%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22rgb(128%2C128%2C128)%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22b%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22rgb(128%2C128%2C128)%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22rgb(0%2C128%2C128)%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22c%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22rgb(128%2C255%2C128)%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22rgb(128%2C128%2C128)%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22d%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22rgb(128%2C128%2C128)%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22rgb(128%2C0%2C128)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22920%22%20height%3D%2264%22%20fill%3D%22rgb(128%2C128%2C128)%22%2F%3E%3Crect%20width%3D%22110%22%20height%3D%2264%22%20fill%3D%22url(%23a)%22%2F%3E%3Crect%20x%3D%22810%22%20width%3D%22110%22%20height%3D%2264%22%20fill%3D%22url(%23b)%22%2F%3E%3Crect%20width%3D%22920%22%20height%3D%2222%22%20fill%3D%22url(%23c)%22%20opacity%3D%22.8%22%2F%3E%3Crect%20y%3D%2242%22%20width%3D%22920%22%20height%3D%2222%22%20fill%3D%22url(%23d)%22%20opacity%3D%22.8%22%2F%3E%3C%2Fsvg%3E" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="map"/><feDisplacementMap in="SourceGraphic" in2="map" scale="16" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+  <header class="leiste">
+    <a class="marke" href="#start" aria-label="KSV Kreis Recklinghausen, zur Startseite"><img src="assets/ksv-logo.png" alt="" width="44" height="44"><span>Kreisschülervertretung<br>Kreis Recklinghausen</span></a>
+    <nav class="wege" aria-label="Hauptnavigation"><a href="#ueber-uns">Über uns</a><a href="#themen">Themen</a><a href="#erreicht">Erreicht</a><a href="#vorstand">Vorstand</a><a href="#termine">Termine</a></nav>
+    <details><summary>Menü</summary><nav aria-label="Hauptnavigation"><a href="#ueber-uns">Über uns</a><a href="#themen">Themen</a><a href="#erreicht">Erreicht</a><a href="#vorstand">Vorstand</a><a href="#termine">Termine</a><a href="#mitmachen">Mitmachen</a></nav></details>
+    <a class="dabei" href="#mitmachen">Dabei sein</a>
   </header>
-
   <main id="inhalt">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-content wrap">
-        <div class="hero-copy">
-          <p class="hero-kicker"><span></span> Für Schülerinnen und Schüler im Kreis Recklinghausen</p>
-          <h1 id="hero-title">Strukturen<br>schaffen.<br><em>Mitbestimmung<br>wagen.</em></h1>
-          <div class="hero-bottom">
-            <p>Wir vernetzen Schülervertretungen, vertreten gemeinsame Anliegen und machen uns für Mitbestimmung stark.</p>
-            <a class="button button-light" href="#ueber-uns">Entdecke die KSV <span aria-hidden="true">↘</span></a>
-          </div>
-        </div>
-        <div class="network" aria-hidden="true">
-          <svg viewBox="0 0 640 680" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <g class="network-lines" stroke="currentColor" stroke-width="1.2"><path d="M80 160L194 85L287 192L442 115L551 194L475 310L558 416L421 514L293 468L160 561L93 417L156 302L80 160Z"/><path d="M80 160L156 302L287 192L316 338L194 85M287 192L442 115L475 310L316 338L421 514L558 416M156 302L93 417L293 468L316 338L475 310L558 416M93 417L160 561L293 468L421 514"/></g>
-            <g class="network-dots" fill="currentColor"><circle cx="80" cy="160" r="8"/><circle cx="194" cy="85" r="5"/><circle cx="287" cy="192" r="11"/><circle cx="442" cy="115" r="6"/><circle cx="551" cy="194" r="8"/><circle cx="475" cy="310" r="11"/><circle cx="558" cy="416" r="5"/><circle cx="421" cy="514" r="8"/><circle cx="293" cy="468" r="11"/><circle cx="160" cy="561" r="6"/><circle cx="93" cy="417" r="8"/><circle cx="156" cy="302" r="5"/><circle cx="316" cy="338" r="14"/></g>
-          </svg>
-          <span class="network-caption">Viele Stimmen.<br>Ein Netzwerk.</span>
-        </div>
-      </div>
-      <div class="hero-footer wrap"><span>Schülervertretung, die verbindet.</span><span>Weiter entdecken ↓</span></div>
+    <section class="start" id="start">
+      <h1><span>Strukturen</span> <span>schaffen.</span> <span>Mitbestimmung</span> <span>wagen.</span></h1>
+      <div class="platz" data-form="logo"><img class="ersatz" src="assets/ksv-logo.png" alt=""></div>
+      <div class="zettel z1"><p>Die Interessenvertretung der Schülerinnen und Schüler im Kreis Recklinghausen.</p><p>Gemeinsam vernetzen, mitbestimmen und Veränderung anstoßen.</p><a class="weiter" href="#ueber-uns">Entdecke die KSV</a></div>
     </section>
 
-    <section class="intro section" id="ueber-uns" aria-labelledby="intro-title">
-      <div class="wrap intro-grid">
-        <div><p class="label"><span></span> Das sind wir</p><h2 id="intro-title">Eine Stimme ist gut.<br><span>Viele bewegen mehr.</span></h2></div>
-        <div class="intro-text"><p>Die Kreisschülervertretung bringt Schülervertretungen im Kreis Recklinghausen zusammen. Gemeinsam schaffen wir Raum für Austausch und vertreten die Interessen von Schülerinnen und Schülern.</p><a class="text-link" href="#mitmachen">Gemeinsam mitmachen <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="wrap pillars" aria-label="Unsere Schwerpunkte"><span>Vernetzen <b>✳</b></span><span>Vertreten <b>✳</b></span><span>Verändern <b>✳</b></span></div>
+    <section class="wir" id="ueber-uns">
+      <div class="text"><h2>Eine Stimme ist gut. Viele Stimmen bewegen etwas.</h2><p>Die Kreisschülervertretung bringt die Schülervertretungen im Kreis Recklinghausen zusammen, ermöglicht Austausch und vertritt gemeinsame Anliegen gegenüber Politik, Verwaltung und Öffentlichkeit.</p><p class="dreiklang"><span>Vernetzen.</span> <span>Vertreten.</span> <span>Verändern.</span></p></div>
+      <figure><div class="platz" data-form="svs"></div><figcaption><b>Über 35 von 67</b> Schülervertretungen im Kreis machen schon mit.</figcaption></figure>
     </section>
 
-    <section class="topics section" id="themen" aria-labelledby="topics-title">
-      <div class="wrap">
-        <div class="section-heading"><div><p class="label"><span></span> Unsere Themen</p><h2 id="topics-title">Gute Schule entsteht<br>nicht von allein.</h2></div><p>Gemeinsam setzen wir uns für Themen ein, die Schülerinnen und Schüler bewegen.</p></div>
-        <div class="topic-list">
-          <article class="topic"><span class="topic-icon" aria-hidden="true">✳</span><div><h3>Klimaschutz</h3><p>Für Nachhaltigkeit und mehr Umweltbewusstsein an Schulen.</p></div><span class="topic-arrow" aria-hidden="true">↗</span></article>
-          <article class="topic"><span class="topic-icon" aria-hidden="true">✦</span><div><h3>Antidiskriminierung</h3><p>Für Chancengerechtigkeit und ein respektvolles Miteinander.</p></div><span class="topic-arrow" aria-hidden="true">↗</span></article>
-          <article class="topic"><span class="topic-icon" aria-hidden="true">↗</span><div><h3>Sichere Schulwege</h3><p>Für sichere Mobilität und bessere Wege zur Schule.</p></div><span class="topic-arrow" aria-hidden="true">↗</span></article>
-        </div>
+    <section class="kreis" id="kreis" data-grund="gruen">
+      <h2>Zehn Städte. Ein Netz.</h2>
+      <div class="platz karte" data-form="kreis"></div>
+      <p class="ohne">Castrop-Rauxel, Datteln, Dorsten, Gladbeck, Haltern am See, Herten, Marl, Oer-Erkenschwick, Recklinghausen und Waltrop.</p>
+      <p class="stadtinfo zettel" role="status" hidden></p>
+    </section>
+
+    <section class="themen" id="themen" data-grund="linde">
+      <h2>Gute Schule entsteht nicht von allein.</h2>
+      <article><div class="platz" data-form="baum"></div><div class="zettel"><h3>AG Klimaschutz</h3><p>Für Nachhaltigkeit und mehr Umweltbewusstsein an Schulen.</p><p class="projekt">Projekt: Aufbruch Klima Vest</p><p>Ansprechpartner folgen.</p><a class="weiter" href="#mitmachen">Mitmachen</a></div></article>
+      <article><div class="platz" data-form="gleich"></div><div class="zettel"><h3>AG Antidiskriminierung</h3><p>Für Gleichberechtigung, Chancengerechtigkeit und ein respektvolles Miteinander.</p><p class="projekt">Projekt: Spenden sammeln für das Frauenhaus</p><p>Ansprechpartner folgen.</p><a class="weiter" href="#mitmachen">Mitmachen</a></div></article>
+      <article><div class="platz" data-form="rad"></div><div class="zettel"><h3>AG Sichere Schulwege</h3><p>Für sichere Mobilität und bessere Bedingungen auf dem Schulweg.</p><p class="projekt">Projekte: Fahrraddemo, 1. Mai, Austausch mit dem ADFC</p><p>Ansprechpartner folgen.</p><a class="weiter" href="#mitmachen">Mitmachen</a></div></article>
+    </section>
+
+    <section class="erreicht" id="erreicht" data-grund="hell">
+      <div class="kopf"><h2>Ideen werden zu Veränderung.</h2><figure><div class="platz" data-form="zahl"></div><figcaption>Über 140 Schülerinnen und Schüler waren bei unseren drei Kreisschülerkonferenzen dabei.</figcaption></figure></div>
+      <ul class="wand" aria-label="Was die KSV gemacht hat">
+        <li class="zettel"><b>16</b> Sitzungen des Kreisvorstands</li>
+        <li class="zettel"><b>6</b> Sitzungen im Ausschuss für Schule und Bildung</li>
+        <li class="zettel"><b>3</b> Landesdelegierten&shy;konferenzen</li>
+        <li class="zettel"><b>3</b> Sitzungen im regionalen Lenkungskreis</li>
+        <li class="zettel"><b>2</b> Sitzungen der AG „Rassismus in RE“</li>
+        <li class="zettel"><b>3</b> Vorträge, zwei davon auf SV-Seminaren</li>
+      </ul>
+    </section>
+
+    <section class="vorstand" id="vorstand">
+      <div class="kopf"><h2>Die Menschen hinter der KSV.</h2><div class="pfeile"><button type="button" data-weg="-1" aria-label="Vorige Karte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-weg="1" aria-label="Nächste Karte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+      <ul class="personen" tabindex="0" aria-label="Der Vorstand, zehn Karten">
+        <li class="person f0"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="90" cy="82" r="34"/><path d="M38 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Kreisschülersprecher/in</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f1"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="82" r="36"/><path d="M47 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Koordination</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f2"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="110" cy="82" r="38"/><path d="M44 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f0"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="95" cy="82" r="34"/><path d="M41 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f1"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="105" cy="82" r="36"/><path d="M38 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f2"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="90" cy="82" r="38"/><path d="M47 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f0"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="82" r="34"/><path d="M44 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f1"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="110" cy="82" r="36"/><path d="M41 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f2"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="95" cy="82" r="38"/><path d="M38 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+        <li class="person f0"><button type="button" aria-pressed="false"><span class="vorn"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="105" cy="82" r="34"/><path d="M47 200c0-46 26-72 62-72s62 26 62 72z"/></svg><b>Vorstand</b><span>Name und Foto folgen</span></span><span class="hinten"><b>Steckbrief</b><span>Schule</span><span>Funktion</span><span>Motivation</span><span>Fun Fact</span></span></button></li>
+      </ul>
+    </section>
+
+    <section class="weg" id="weg">
+      <h2>So kommt deine Stimme an.</h2>
+      <div class="platz" data-form="weg"></div>
+      <ol>
+        <li><b>Deine SV</b><span>Jede Schule hat ihre Schülervertretung.</span></li>
+        <li><b>Delegierte</b><span>Sie sprechen für ihre Schule.</span></li>
+        <li><b>Kreisschüler&shy;konferenz</b><span>Hier treffen sich die Schulen aus dem Kreis.</span></li>
+        <li><b>Vorstand und AGs</b><span>Zehn Personen und drei Arbeitsgruppen bleiben dran.</span></li>
+        <li><b>Politik und Verwaltung</b><span>Dort vertreten wir, was uns gemeinsam wichtig ist.</span></li>
+      </ol>
+    </section>
+
+    <section class="termine" id="termine">
+      <h2>Was steht als Nächstes an?</h2>
+      <div class="spalten">
+        <div class="block"><h3>Termine</h3><ul><li>Kreisschülerkonferenzen</li><li>Vorstandssitzungen</li><li>AG-Sitzungen</li><li>Veranstaltungen</li></ul><p class="folgt">Die nächsten Termine folgen.</p></div>
+        <div class="block"><h3>Neuigkeiten</h3><p>Meldungen, Stellungnahmen und Rückblicke aus der KSV.</p><p class="folgt">Weitere Informationen folgen.</p></div>
+        <form class="zettel" data-demo="Das ist eine Demo, deine Adresse wurde nicht gesendet."><h3>Newsletter</h3><label for="nl">E-Mail</label><input id="nl" type="email" autocomplete="email" required><button class="weiter">Anmelden</button><p class="meldung" role="status"></p></form>
+        <div class="block"><h3>Partner</h3><p>Fester Partner: Regionales Bildungsbüro.</p><p>Wer die KSV unterstützen will, ist hier willkommen.</p></div>
+        <div class="block"><h3>Links</h3><ul><li><a href="https://ksv-re.de">Mitgliederbereich</a></li><li>Instagram folgt</li><li>Satzung folgt</li></ul></div>
       </div>
     </section>
 
-    <section class="updates section" id="termine" aria-labelledby="updates-title"><div class="wrap updates-grid"><div><p class="label"><span></span> Auf dem Laufenden</p><h2 id="updates-title">Was steht<br>als Nächstes an?</h2></div><div class="updates-copy"><p>Hier findest du künftig Termine, Neuigkeiten und Einblicke in unsere Arbeit.</p><span class="updates-note">Weitere Informationen folgen.</span></div></div></section>
-    <section class="join section" id="mitmachen" aria-labelledby="join-title"><div class="wrap join-inner"><p class="label"><span></span> Deine Stimme zählt</p><h2 id="join-title">Veränderung beginnt<br><em>mit dir.</em></h2><p>Du möchtest dich einbringen oder deine Schülervertretung mit anderen vernetzen? Hier entsteht ein Ort für deine Ideen und Möglichkeiten zur Beteiligung.</p><a class="button button-dark" href="#ueber-uns">Mehr über die KSV <span aria-hidden="true">↗</span></a><span class="join-star" aria-hidden="true">✳</span></div></section>
+    <section class="mitmachen" id="mitmachen" data-grund="gelb">
+      <h2>Veränderung beginnt nicht irgendwann. Sie beginnt mit dir.</h2>
+      <p class="ruf"><label for="wort">Was soll sich ändern?</label><input id="wort" maxlength="12" autocomplete="off" placeholder="Dein Wort"></p>
+      <div class="platz" data-form="wort"></div>
+      <div class="unten"><ul><li>Komm zur Kreisschülerkonferenz.</li><li>Mach in einer Arbeitsgruppe mit.</li><li>Schick uns dein Anliegen.</li><li>Vernetze deine SV mit uns.</li></ul>
+      <form class="zettel" data-demo="Das ist eine Demo, deine Nachricht wurde nicht gesendet."><label for="kn">Name</label><input id="kn" autocomplete="name" required><label for="km">E-Mail</label><input id="km" type="email" autocomplete="email" required><label for="kt">Nachricht</label><textarea id="kt" rows="3" required></textarea><button class="weiter">Abschicken</button><p class="meldung" role="status"></p></form></div>
+    </section>
+    <footer data-grund="gruen"><p class="absender"><img src="assets/ksv-logo.png" alt="" width="64" height="64">Kreisschülervertretung<br>Kreis Recklinghausen</p><p class="motto">Strukturen schaffen.<br>Mitbestimmung wagen.</p><nav aria-label="Fußbereich"><a href="#mitmachen">Kontakt</a><a href="https://ksv-re.de">Mitgliederbereich</a><a href="https://ksv-re.de/impressum">Impressum</a><a href="https://ksv-re.de/datenschutz">Datenschutz</a><a href="#start">Nach oben</a></nav><p class="bald">Instagram, Satzung und Geschäftsordnung folgen.</p></footer>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="#start" aria-label="KSV Kreis Recklinghausen – zur Startseite"><img src="assets/ksv-logo.png" alt="" width="120" height="120"></a><p>Kreisschülervertretung<br>Kreis Recklinghausen</p></div><p>Strukturen schaffen.<br>Mitbestimmung wagen.</p><a href="#start">Zurück nach oben ↑</a></div></footer>
 </body>
 </html>
