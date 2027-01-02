@@ -8,7 +8,7 @@ Sprache: Antworte und schreibe Texte auf Deutsch, mit vollständiger Rechtschrei
 
 ## 1. Worum es geht
 
-Du baust die neue Website der Kreisschülervertretung (KSV) Kreis Recklinghausen fertig. Es geht um die Startseite und die Unterseiten. Die Startseite ist schon gebaut und steht im Zweig `Claude`. Du baust darauf weiter. Du fängst nicht neu an.
+Du baust die neue Website der Kreisschülervertretung (KSV) Kreis Recklinghausen fertig. Es geht um die Startseite und die Unterseiten. Die Startseite ist schon gebaut und steht seit dem 02.01.2027 auf ausdrücklichen Wunsch des Auftraggebers im Zweig `main`: Claudes Perlen-Version ist die gemeinsame Grundlage. Der vorherige `main`-Entwurf ist unverändert im Zweig `Codex` gesichert. Du baust darauf weiter. Du fängst nicht neu an.
 
 Das Motto lautet: **Strukturen schaffen. Mitbestimmung wagen.**
 
@@ -18,8 +18,8 @@ Die Seite soll Schülerinnen und Schüler im Kreis ansprechen und zeigen, dass d
 
 ## 2. Zuerst: Arbeitsweise und Regeln
 
-1. **Stand holen:** `git fetch`, dann `git switch -c codex/ksv-fertig origin/Claude`. Arbeite auf diesem eigenen Branch, nie direkt auf `Claude` oder `main`.
-2. **`main` nicht anfassen.** Der Zweig `main` ist Davids gültiger Stand. Änderungen dort gehen nur über einen Pull Request, den David prüft.
+1. **Stand holen:** `git fetch`, dann `git switch -c codex/ksv-fertig origin/main`. Arbeite auf diesem eigenen Branch, nie direkt auf `Claude` oder `main`.
+2. **`main` nicht direkt bearbeiten.** Der Zweig `main` enthält den gemeinsamen Perlen-Entwurf. Weitere Änderungen dort gehen über einen Pull Request, den David prüft.
 3. **Nichts veröffentlichen.** Kein Deployment, kein Cloudflare, keine Domain. Nur auf dem Branch arbeiten und als Pull Request anbieten.
 4. **Keine Geheimnisse ins Repo:** keine Zugangsdaten, keine Passwörter, keine Tokens, keine privaten Adressen oder Telefonnummern. Das Repo ist öffentlich.
 5. **Nichts erfinden.** Keine Namen, Termine, Zahlen, Erfolge, Fotos oder Zitate, die es nicht gibt. Fehlendes wird als klar markierter Platzhalter gebaut, zum Beispiel "Name folgt" oder "Weitere Informationen folgen". Die Zahlen, die es gibt, stehen in `INHALT.md`. Nur diese verwenden.
@@ -208,7 +208,7 @@ Wenn ein Punkt nicht geht, schreibst du das in die Pull-Request-Beschreibung. Da
 ## 8. So gibst du die Arbeit ab
 
 1. Commits auf dem Branch `codex/ksv-fertig`, mit kurzen, klaren Nachrichten auf Deutsch.
-2. Einen Pull Request nach `Claude` öffnen, **nicht** nach `main`.
+2. Einen Pull Request nach `main` öffnen. Die Übernahme der Perlen-Version als gemeinsame Grundlage ist seit dem 02.01.2027 ausdrücklich freigegeben.
 3. In der Pull-Request-Beschreibung stehen:
    - Was gebaut wurde, Seite für Seite.
    - Welche Screenshots und Messwerte du hast (Breite, fps).
