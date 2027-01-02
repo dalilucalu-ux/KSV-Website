@@ -1,5 +1,11 @@
 # Changelog
 
+## 02.01.2027 – Demo der ganzen Startseite
+
+- Eine durchgehende 3D-Kamerafahrt (`erlebnis.js`, `erlebnis.css`): Megafon ruft das Motto, Flug durch den Trichter auf die Kreiskarte, Säulen wachsen zur Wand, Vorstandskarten, Themen, Zebrastreifen werden zu Infokarten, das Megafon saugt sie ein, Mitmachen.
+- Ideen vom Ideenboard: Vorstand vorstellen, Linksammlung, Partner, Newsletter, Neuigkeiten, Über uns, Kontaktformular. Formulare senden noch nichts.
+- Ansehen nur über einen lokalen Server. `style.css` und `script.js` werden nicht mehr geladen.
+
 ## 02.01.2027 – Bausteine ergänzt
 
 - Logo, 3D-Relief, Schrift "KSV Halle" und Bauskripte unter `_notizen/bausteine/`. Die Website selbst ist unverändert.

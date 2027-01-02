@@ -1,0 +1,65 @@
+@charset "UTF-8";
+/* KSV-Startseite als eine Kamerafahrt. Ohne 3D (kein WebGL, reduzierte Bewegung, kein JS) bleibt eine lesbare Filzseite. */
+@font-face { font-family:"KSV Halle"; src:url(assets/schrift/KSVHalle-Regular.ttf) format("truetype"); font-display:swap; }
+@font-face { font-family:"Outfit"; src:url(assets/schrift/outfit-latin-wght-normal.woff2) format("woff2"); font-weight:100 900; font-display:swap; }
+:root { --filz:#0d4431; --tief:#0b2f23; --papier:#f1eee0; --nadel:#fcc314; --tinte:#12332a; --strasse:#1d2b27; }
+* { box-sizing:border-box; }
+html { background:var(--tief); -webkit-text-size-adjust:100%; }
+body { margin:0; color:var(--papier); font:400 1.06rem/1.5 "Outfit",system-ui,sans-serif; overflow-x:clip; }
+a { color:inherit; } p { margin:0 0 .8rem; } button,input,textarea { font:inherit; color:inherit; }
+:focus-visible { outline:3px solid var(--nadel); outline-offset:4px; }
+.hell :focus-visible { outline-color:#0b5a3e; }
+h1,h2,h3 { margin:0; font-family:"KSV Halle","Outfit",sans-serif; font-weight:400; text-transform:uppercase; line-height:1.05; }
+h1 { font-size:clamp(1.8rem,7.4vw,7rem); } h2 { font-size:clamp(1.65rem,4.3vw,4.4rem); } h3 { font-size:clamp(1.3rem,2vw,2rem); }
+.sprung { position:fixed; z-index:30; left:1rem; top:-5rem; padding:.7rem 1rem; background:var(--nadel); color:var(--tinte); } .sprung:focus { top:1rem; }
+.vorlesen { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+#buehne, .faser { position:fixed; inset:0; width:100%; height:100%; } #buehne { z-index:0; } .faser { z-index:1; pointer-events:none; }
+
+.leiste { position:fixed; z-index:20; top:1rem; left:50%; width:min(100% - 2rem,58rem); height:64px; transform:translateX(-50%); display:flex; align-items:center; gap:1.5rem; padding:0 .5rem 0 .6rem; border-radius:32px; background:rgba(8,38,28,.86); box-shadow:inset 0 0 0 1px rgba(236,235,231,.16); }
+html.lg .leiste { background:rgba(12,12,15,.28); backdrop-filter:brightness(1.12) blur(2px) url(#liquid); box-shadow:inset 0 0 0 1px rgba(236,235,231,.16), inset 0 1px 0 rgba(236,235,231,.35), inset 0 -1px 0 rgba(236,235,231,.08), 0 18px 40px -20px rgba(3,20,14,.8); transition:background .4s; }
+html.lg .hell .leiste { background:rgba(8,42,31,.8); }
+.marke { display:flex; align-items:center; gap:.7rem; margin-right:auto; text-decoration:none; font-size:.8rem; font-weight:600; line-height:1.2; } .marke img { width:48px; height:48px; padding:3px; border-radius:50%; background:var(--papier); object-fit:contain; }
+.wege { display:none; gap:1.4rem; } .wege a { padding:.7rem 0; text-decoration:none; font-weight:500; background:linear-gradient(var(--nadel),var(--nadel)) 0 78%/0 2px no-repeat; transition:background-size .25s; } .wege a:hover { background-size:100% 2px; }
+.dabei { display:none; align-items:center; height:48px; padding:0 1.3rem; border-radius:24px; background:var(--nadel); color:var(--tinte); text-decoration:none; font-weight:650; }
+.leiste details { position:relative; } .leiste summary { list-style:none; cursor:pointer; min-height:48px; display:flex; align-items:center; padding:0 1rem; font-weight:600; } .leiste summary::-webkit-details-marker { display:none; }
+.leiste details nav { position:absolute; right:0; top:60px; display:grid; min-width:12rem; padding:.5rem; background:var(--papier); color:var(--tinte); box-shadow:4px 8px 20px rgba(2,18,12,.5); } .leiste details nav a { padding:.8rem; text-decoration:none; font-weight:600; }
+
+.akt { position:relative; z-index:2; } .halt { position:relative; padding:6rem clamp(1.2rem,4.4vw,4.5rem) 3rem; }
+.akt-hell { background:var(--papier); color:var(--tinte); } .akt-gelb { background:var(--nadel); color:var(--tinte); }
+.zettel { max-width:min(23rem,calc(100vw - 2.9rem)); padding:1.5rem 1.4rem 1.2rem; color:var(--tinte); background:linear-gradient(165deg,#f7f4e8,#e9e5d2); transform:rotate(-1.4deg); box-shadow:1px 1px 0 #cdc8b0, 8px 12px 18px -4px rgba(2,18,12,.55); position:relative; }
+.zettel::before,.zettel::after { content:""; position:absolute; top:.55rem; width:24px; height:3px; border-radius:1px; background:linear-gradient(#f3f4f3,#8d9491); box-shadow:1px 2px 2px rgba(2,18,12,.5); } .zettel::before { left:1.4rem; transform:rotate(3deg); } .zettel::after { right:1.4rem; transform:rotate(-4deg); }
+.zettel p:first-child { font-weight:700; line-height:1.3; } .zettel p:last-child { margin:0; }
+.anhaenger { display:inline-block; margin-top:1.3rem; text-decoration:none; color:var(--tinte); filter:drop-shadow(1px 1px 0 #b98b05) drop-shadow(5px 8px 6px rgba(2,18,12,.5)); transform:rotate(2deg); transform-origin:95% 50%; transition:transform .45s cubic-bezier(.3,1.7,.5,1); border:0; background:none; padding:0; cursor:pointer; }
+.anhaenger span { display:block; padding:1.05rem 4rem 1rem 1.3rem; font:400 1.08rem/1.1 "KSV Halle","Outfit",sans-serif; text-transform:uppercase; background:radial-gradient(circle at calc(100% - 26px) 50%,#06291e 0 6px,#a87a35 6.5px 8px,#e7c180 8.5px 11px,transparent 11.5px),var(--nadel); clip-path:polygon(0 0,calc(100% - 24px) 0,100% 32%,100% 68%,calc(100% - 24px) 100%,0 100%); }
+.akt-gelb .anhaenger span { background-color:#0d4431; color:var(--papier); } .anhaenger:hover { transform:rotate(-3deg); }
+.dreiklang { font:400 clamp(1rem,1.6vw,1.5rem)/1.3 "KSV Halle","Outfit",sans-serif; text-transform:uppercase; color:#0b5a3e; }
+.themen article { max-width:26rem; } .infos { display:grid; gap:1.2rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); list-style:none; padding:0; }
+.info { display:flex; flex-direction:column; padding:1.6rem 1.5rem; color:var(--tinte); background:linear-gradient(170deg,#f9f7ee,#ebe7d6); box-shadow:1px 1px 0 #cdc8b0,0 18px 30px -12px rgba(0,10,6,.6); } .info h3 { margin-bottom:.9rem; } .info p { margin-bottom:.9rem; }
+.info ul { margin:0; padding:0; list-style:none; } .info li a,.info li span { display:flex; justify-content:space-between; gap:1rem; padding:.7rem 0; border-top:2px dashed rgba(18,51,42,.3); font-weight:600; text-decoration:none; } .info li span { font-weight:400; } .info li a:hover { color:#0b5a3e; text-decoration:underline; }
+.info.b2 { background:var(--nadel); } .info.b3 { background:#cfe3b4; } .info.b5 { background:#0f5a40; color:var(--papier); }
+label { display:block; font-weight:600; margin:.5rem 0 .25rem; } input,textarea { width:100%; padding:.65rem .8rem; border:0; border-bottom:3px solid var(--tinte); border-radius:0; background:rgba(255,255,255,.6); color:var(--tinte); } textarea { resize:none; display:block; }
+.stempel { margin-top:.8rem; min-height:46px; padding:.6rem 1.1rem; border:3px solid currentColor; background:none; font:400 1rem/1 "KSV Halle","Outfit",sans-serif; text-transform:uppercase; cursor:pointer; transform:rotate(-1.5deg); transition:transform .15s; } .stempel:active { transform:rotate(-1.5deg) scale(.94); } .meldung { min-height:1.5em; margin:.5rem 0 0; font-weight:600; }
+.mitmachen { display:grid; gap:1rem 2rem; } .kontakt { max-width:30rem; } .reihe { display:grid; gap:0 1rem; }
+.stadt,.knopfreihe { display:none; }
+footer { position:relative; z-index:3; padding:4rem clamp(1.2rem,4.4vw,4.5rem) 2.5rem; background:var(--tief); display:flex; flex-wrap:wrap; gap:1.5rem 3rem; align-items:end; justify-content:space-between;
+  --z:14px; mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50% 0/calc(2*var(--z)) var(--z) repeat-x,linear-gradient(#000 0 0) 0 var(--z)/100% 100% no-repeat; }
+footer .motto { font:400 clamp(1.1rem,2vw,1.8rem)/1.15 "KSV Halle","Outfit",sans-serif; text-transform:uppercase; } footer nav { display:flex; flex-wrap:wrap; gap:.4rem 1.5rem; } footer a { padding:.5rem 0; font-weight:600; }
+
+/* ---- Mit 3D: Abschnitte überlappen, die Kamera macht den Übergang ---- */
+.drei .akt { height:var(--h); background:none; pointer-events:none; } .drei .akt + .akt { margin-top:-100vh; }
+.drei .halt { position:sticky; top:0; height:100vh; height:100dvh; padding-block:6.2rem 2.2rem; overflow:hidden; visibility:hidden; } .drei .halt.an { visibility:visible; }
+.drei .halt a,.drei .halt button,.drei .halt input,.drei .halt textarea,.drei .info,.drei .zettel { pointer-events:auto; }
+html:not(.drei) .a3 .vorlesen { position:static; width:auto; height:auto; clip-path:none; white-space:normal; margin-top:1rem; }
+html:not(.drei) .themen h3 { margin-top:1.6rem; }
+.drei h1 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.drei .text { will-change:transform,opacity; } .drei .a1 .text { position:absolute; left:clamp(1.2rem,4.4vw,4.5rem); bottom:2.4rem; }
+.drei .a2 .text { max-width:31rem; } .drei .a3 .text { text-align:center; } .drei .a4 h2 { max-width:12em; }
+.drei .stadt { display:block; position:absolute; left:0; top:0; padding:.3em .6em; border:0; background:var(--papier); color:var(--tinte); font-size:.86rem; font-weight:650; line-height:1.1; white-space:nowrap; cursor:pointer; box-shadow:1px 2px 5px rgba(2,18,12,.35); } .drei .stadt[aria-expanded=true] { background:var(--nadel); z-index:3; }
+.drei .stadt small { display:none; font-size:.86rem; font-weight:400; white-space:normal; width:12rem; margin-top:.3rem; text-align:left; } .drei .stadt[aria-expanded=true] small { display:block; }
+.drei .themen article { position:absolute; left:clamp(1.2rem,4.4vw,4.5rem); bottom:3rem; max-width:22rem; }
+.drei .knopfreihe { display:flex; gap:.6rem; justify-content:center; position:absolute; left:0; right:0; bottom:1.6rem; } .knopfreihe button { width:52px; height:52px; border:0; background:var(--nadel); color:var(--tinte); cursor:pointer; clip-path:polygon(0 50%,42% 0,42% 28%,100% 28%,100% 72%,42% 72%,42% 100%); } .knopfreihe button + button { transform:scaleX(-1); }
+.drei .infos { position:absolute; inset:0; margin:0; display:block; perspective:1300px; perspective-origin:50% 52%; } .drei .info { position:absolute; left:50%; top:54%; width:min(20rem,76vw); height:min(27rem,60vh); margin:calc(min(27rem,60vh)/-2) 0 0 calc(min(20rem,76vw)/-2); overflow:hidden; backface-visibility:hidden; will-change:transform; cursor:grab; touch-action:pan-y; } .drei .info::after { content:""; position:absolute; inset:0; background:var(--papier); opacity:calc(1 - var(--i,1)); pointer-events:none; }
+.drei .a5 h2 { text-align:center; position:relative; }
+.drei .mitmachen { height:100%; align-content:end; }
+@media (min-width:900px) { .leiste details { display:none; } .wege,.dabei { display:flex; } .reihe { grid-template-columns:1fr 1fr; } .drei .themen article { bottom:auto; top:38%; } .drei .mitmachen { align-content:center; grid-template-columns:minmax(0,33rem) 1fr; } }
+@media (max-width:899px) { .drei .zettel { padding:1.3rem 1.1rem .9rem; font-size:.96rem; } .drei .mitmachen p.ruf { font-size:.95rem; margin-bottom:.2rem; } .drei .stadt { font-size:.7rem; } .drei .mitmachen { gap:.3rem; } .drei .kontakt label { margin:.2rem 0 .1rem; font-size:.92rem; } .drei .kontakt input,.drei .kontakt textarea { padding:.45rem .7rem; } .reihe { grid-template-columns:1fr 1fr; } .drei .a6 h2 { font-size:1.45rem; } }

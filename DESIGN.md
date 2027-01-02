@@ -40,4 +40,7 @@ Schrift ist Arial; das Netzwerk ist starr und kreuzt die Überschrift; die Pfeil
 Flüssig (mindestens 55 fps beim Scrollen), Handy ab 320 px ohne seitliches Scrollen, mit Tastatur bedienbar, `prefers-reduced-motion` beachtet, Texte auch ohne JavaScript lesbar, Kontrast mindestens 4,5:1, in Chrome geprüft.
 
 ## Abweichungen
-(Hier eintragen.)
+- Stand 02.01.2027: Kamerafahrt statt Abschnitte. Jeder Übergang endet in einer Fläche, die der Grund des nächsten Akts ist (Nils: keine flachen Übergänge).
+- Vorstand als eigener Akt vor den Themen (6 Stimmen im Ideenboard). Platzhalterkarten, bis Namen, Bilder und Einverständnis da sind.
+- Zettel und Startsatz aus Davids Briefing. "Weiter entdecken" entfällt.
+- Bei reduzierter Bewegung oder ohne WebGL: ruhige Seite ohne 3D mit allen Texten.
