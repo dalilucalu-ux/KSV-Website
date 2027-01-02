@@ -30,6 +30,35 @@ Die Seite soll Schülerinnen und Schüler im Kreis ansprechen und zeigen, dass d
 
 ---
 
+## 2b. Werkzeuge: was du brauchst und was nicht
+
+Prüfe zuerst, was auf dem Rechner schon installiert ist. Installiere nur, was in dieser Liste steht, und nur von den offiziellen Seiten. Alles andere fragst du vorher ab. Schreibe in die Pull-Request-Beschreibung, welche Werkzeuge vorhanden waren, welche du installiert hast und welche fehlen.
+
+Unter Windows heißt `python3` meist `py`. Die Befehle unten sind für macOS und Linux geschrieben, passe sie dann an.
+
+### Pflicht für die Website
+- **Git** (git-scm.com). Prüfen mit `git --version`. Gebraucht für Branch, Commits und Pull Request.
+- **Google Chrome**. Gebraucht für Bildschirmfotos, Bildrate und die Konsole. Prüfen, ob Chrome installiert ist.
+- **Python 3.10 oder neuer** (python.org). Prüfen mit `python3 --version` bzw. `py --version`. Gebraucht für `vorschau.py`. Das Skript nutzt nur die Standardbibliothek, du musst dafür nichts installieren.
+- **Node.js LTS** (nodejs.org). Prüfen mit `node --version` und `npm --version`. Gebraucht nur für die automatischen Browser-Tests.
+- **playwright-core** für die Tests. Installiere es in einem eigenen Testordner außerhalb des Repos, zum Beispiel `npm install playwright-core`. Lege keine `node_modules` im Repo an. Die Tests nutzen die installierte Chrome-Version (`channel: 'chrome'`), ein zusätzlicher Browser-Download ist nicht nötig.
+
+### Nur bei Bedarf, vorher fragen
+- **Python-Pakete `fonttools` und `brotli`** (`pip install fonttools brotli`). Nur nötig, wenn die Schrift neu gebaut werden soll (`_notizen/bausteine/build_ksv_sans.py`). Das Skript liegt im Repo, der Ordner `_notizen/` ist lokal.
+- **Python-Paket `pillow`** (`pip install pillow`). Nur zum Umwandeln von Bildern in `.webp` und zum Zusammensetzen von Kontaktbögen für die Prüfung.
+- **Blender** (blender.org). Nur für neue 3D-Modelle. Vorher Referenzfotos des echten Objekts suchen und erst dann modellieren. Das Ergebnis als `.glb` unter `assets/3d/` ablegen, möglichst unter 1,5 MB. Blender nicht ungefragt installieren. Skripte so schreiben, dass sie ohne feste Pfade laufen, Pfade als Argument übergeben.
+- **ffmpeg** (ffmpeg.org). Nur für Videos. Videos als MP4 (H.264), möglichst unter 5 MB, ohne Ton oder mit ruhigem Ton.
+
+### Nicht nötig für diese Aufgabe
+- Kein Framework (React, Next.js, Vue), kein Build-Schritt, kein npm-Paket im Repo.
+- Kein Cloudflare, kein Wrangler, keine Datenbank, kein Docker, keine Server-Software.
+- Keine Erweiterungen, die Seiten mitlesen, und keine Programme aus unbekannten Quellen, keine inoffiziellen Installer oder Cracks.
+
+### Sicherheit bei allem, was du installierst
+- Nur von den offiziellen Seiten laden, nie von Links aus Nachrichten.
+- Installierte Pakete nicht ins Repo kopieren. Nur `package.json` oder Requirements-Dateien dürfen ins Repo, und das nur, wenn es wirklich nötig ist.
+- Keine Zugangsdaten beim Installieren eingeben, die nicht für die Website gedacht sind.
+
 ## 3. Wichtige Dateien, in dieser Reihenfolge lesen
 
 1. `AGENTS.md`: Hinweise für Codex und andere KI-Helfer.
